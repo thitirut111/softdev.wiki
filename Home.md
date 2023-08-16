@@ -1,3 +1,10 @@
+สารบัญ
+* [ Source Code depository หรือ Source Code Control](https://github.com/s6501012610033/softdev/wiki/Home/_edit#source-code-depository-%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD-source-code-code-control)
+* [Cloud for App Deployment](https://github.com/s6501012610033/softdev/wiki/Home/_edit#cloud-for-app-deployment)
+* [Development Framework ](https://github.com/s6501012610033/softdev/wiki/Home/_edit#development-framework)
+* [Software Tools and Library](https://github.com/s6501012610033/softdev/wiki/Home/_edit#software-tools-and-library)
+***
+
 # Source Code depository หรือ Source Code Code Control
 ### Github
 ### วิธีการสมัคร (Registration)
@@ -38,7 +45,6 @@
 5. เมื่อเสร็จสิ้นให้กด save page ที่มุมขวาล่าง
 ![IMG_2260](https://github.com/s6501012610033/softdev/assets/142325369/ba6e447d-a53d-409d-a259-4eecf342722a)
 
-
 6. ในกรณีที่ต้องการเพิ่ม collaborators ให้เลือกเมนู settings
 ![IMG_2256](https://github.com/s6501012610033/softdev/assets/142325369/ee7210e8-192e-4615-b1da-e71e4ea5b559)
 
@@ -59,7 +65,6 @@
 
 2. กด Get a new email address เพื่อสร้างอีเมลใหม่
 ![IMG_2263](https://github.com/s6501012610033/softdev/assets/142325369/6c1bd6d5-329b-4278-a92e-921594ed7a7f)
-
 
 3. พิมพ์ email address ที่ต้องการแล้วกด Next
 ![IMG_2264](https://github.com/s6501012610033/softdev/assets/142325369/57ce5e28-b0ab-4c37-966e-0bef72538502)
@@ -90,6 +95,17 @@
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 
+1. กด New >> Folder เพื่อสร้างโฟลเดอร์ใหม่
+![cs1](https://github.com/s6501012610033/softdev/assets/142330962/7ec98cd7-6f79-467e-98f1-79b2d1a42fd9)
+
+2. พิมพ์ชื่อ Folder ที่ต้องการแล้วกด Create
+![cs2](https://github.com/s6501012610033/softdev/assets/142330962/5f22059e-b370-4680-9657-4fc670ad4630)
+
+3. กดที่ปุ่มแชร์ของโฟลเดอร์ที่ต้องการแชร์
+![cs3](https://github.com/s6501012610033/softdev/assets/142330962/36bcfef2-25f6-4876-8a25-da1a507aec82)
+
+4. พิมพ์อีเมลของเพื่อนร่วมทีม แล้วกด Send หรือ Copy link เพื่อแชร์ให้เพื่อนร่วมทีม
+![cs4](https://github.com/s6501012610033/softdev/assets/142330962/03114981-71b7-4b6a-bc00-0067ddf8533e)
 
 # Development Framework 
 
