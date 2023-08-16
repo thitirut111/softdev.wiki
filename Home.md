@@ -68,18 +68,25 @@
 ![IMG_2265](https://github.com/s6501012610033/softdev/assets/142325369/4c648d03-0022-4ebf-8968-9b5ad2a6ae73)
 
 5. พิมพ์ชื่อ-สกุล แล้วกด Next
+![IMG_2266](https://github.com/s6501012610033/softdev/assets/142325369/599d437a-b8e0-4973-8ca2-2586d8f9823c)
 
 6. เลือกประเทศและวันเกิด แล้วกด Next
+![IMG_2267](https://github.com/s6501012610033/softdev/assets/142325369/31d006fb-49a2-408c-b86f-8a7c144e7732)
 
 7. กด Next เพื่อไปหน้ายืนยันตัวตนว่าไม่ใช่หุ่นยนต์
+![IMG_2268](https://github.com/s6501012610033/softdev/assets/142325369/2bbabeed-ad24-4aab-9303-bb830d8e0098)
 
 8. หมุนให้ภาพทางด้านขวาหันไปทิศทางเดียวกับที่ภาพทางด้านซ้ายชี้ไป แล้วกด Submit
+![IMG_2269](https://github.com/s6501012610033/softdev/assets/142325369/440f2de2-9fd5-406e-9797-a535590c2d4b)
 
 9. เลือกว่าต้องการ Stay sign in หรือไม่ เมื่อเข้า Onedrive ครั้งหน้าจะได้ไม่ต้องลงชื่อเข้าใช้อีกครั้ง
+![IMG_2270](https://github.com/s6501012610033/softdev/assets/142325369/dbb08be7-d2b9-46ce-9e7b-c17632cc2846)
 
 10. อ่านเนื้อหาทั้ง 3 หน้าแล้วกด Let's get start
+![IMG_2271](https://github.com/s6501012610033/softdev/assets/142325369/6159d0d5-46c0-4067-ada6-7f4af0a463d1)
 
 11. เสร็จสิ้น
+![IMG_2272](https://github.com/s6501012610033/softdev/assets/142325369/ac932aba-2dba-4b70-8329-2678e2628c60)
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 
