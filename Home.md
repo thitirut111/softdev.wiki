@@ -8,9 +8,19 @@
 ![IMG_2243](https://github.com/s6501012610033/softdev/assets/142325369/3947e495-97a2-4e52-b396-ff8e12798719)
 
 3. กรอก email, สร้าง password และ username, เลือกว่าจะรับข่าวสารผ่านทาง email หรือไม่, verify, และกด create account
+![IMG_2249](https://github.com/s6501012610033/softdev/assets/142325369/96908976-f3d2-4693-9f9f-7b816be6e64d)
+
 4. กรอก code ที่จะส่งมาทาง email
+
+![IMG_2252](https://github.com/s6501012610033/softdev/assets/142325369/53e658f0-a102-4798-a375-8d67ea7a4924)
+
 5. ในส่วนนี้สามารถเลือกตอบ โดยจะเป็นตัวช่วยในการเลือกใข้เครื่องมือ หรือสามารถกด skip personalization ด้านล่างได้
+![IMG_2253](https://github.com/s6501012610033/softdev/assets/142325369/00f8cb6a-16e1-46e2-93b4-2cf8e0bd4f09)
+
+
 6. เมื่อตั้งค่าทุกอย่างเรียบร้อยแล้ว จะปรากฏหน้าต่างดังรูป  
+![IMG_2254](https://github.com/s6501012610033/softdev/assets/142325369/87dafbab-bbf1-4449-a42c-f7bf8d963a18)
+
 # Cloud for App Deployment
 ### **One drive**
 ### วิธีการสมัคร (Registration)
