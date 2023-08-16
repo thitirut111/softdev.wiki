@@ -123,7 +123,7 @@
 ![VScodeRegistration4](https://github.com/s6501012610033/softdev/assets/142330962/48143d36-b2e5-4ea3-8166-62d0e51c2c25)
 
 5. กด Install
-
+![VScodeRegistration5](https://github.com/s6501012610033/softdev/assets/142330962/fe58ad20-9bda-4988-ad1b-f2db5222b71e)
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 # Software Tools and Library
