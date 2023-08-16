@@ -55,16 +55,12 @@
 ### **One drive**
 ### วิธีการสมัคร (Registration)
 1. ไปที่ [เว็บไซต์ของ Onedrive](https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage) แล้วกด Try for free เพื่อไปที่หน้า Create account
-![1GzJfjlsBcUFuCp1e29wXvWkdlfr-soT2=w378-h282-p-k-nu-iv4](https://github.com/s6501012610033/softdev/assets/142325369/8e490f46-d236-4a47-99aa-6bf4d1f12fb9)
 
 2. กด Get a new email address เพื่อสร้างอีเมลใหม่
-![1H_8IwdCaQPRLbJGQ6B54XZgnKJff09MG=w378-h282-p-k-nu-iv2](https://github.com/s6501012610033/softdev/assets/142325369/9d06e348-681c-4e61-8f29-55940322aa80)
 
 3. พิมพ์ email address ที่ต้องการแล้วกด Next
-![1D8MjtKqAsankrn6CZvd59lJBpdT6FRgo=w238-h178-p-k-nu-iv2](https://github.com/s6501012610033/softdev/assets/142325369/7913bb76-e977-43f2-9000-b5bf9106021f)
 
 4. พิมพ์ password ที่ต้องการแล้วกด Next
-![1ECa5pTxVER4nwFOnquRYarqjmmBf0bIU=w238-h178-p-k-nu-iv2](https://github.com/s6501012610033/softdev/assets/142325369/0373c580-7e24-42a4-bf77-9febe7a355dc)
 
 5. พิมพ์ชื่อ-สกุล แล้วกด Next
 ![1v0GM5cTCw4t5oKWgfS0SyXvyvcWday02=w238-h178-p-k-nu-iv2](https://github.com/s6501012610033/softdev/assets/142325369/6ee74b95-6c46-4ca6-9dff-4d5132236427)
