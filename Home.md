@@ -137,7 +137,7 @@
 
 3. กด next, accept terms in the License Agreement จะแสดงหน้าต่างที่บอกตำแหน่งไฟล์
 
-4. กด install
+4. กด next ไปเรื่อยจนหน้าสุดท้ายให้กด install
 
 5. เมื่อ install เสร็จสิ้น กด finish
 
