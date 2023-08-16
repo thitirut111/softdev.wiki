@@ -126,6 +126,46 @@
 
 ![VScodeRegistration5](https://github.com/s6501012610033/softdev/assets/142330962/fe58ad20-9bda-4988-ad1b-f2db5222b71e)
 
+
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
+
+### React
+### วิธีการสมัคร (Registration)
+1. เข้าไปที่เว็บไซต์ https://nodejs.org/en/download/current กด download version ที่ต้องการ
+
+2. เมื่อ download เรียบร้อย ให้กดเปิดขึ้นมา
+
+3. กด next, accept terms in the License Agreement จะแสดงหน้าต่างที่บอกตำแหน่งไฟล์
+
+4. กด install
+
+5. เมื่อ install เสร็จสิ้น กด finish
+
+6. สร้างโฟลเดอร์ใหม่ขึ้นมา
+
+7. กดตรงชื่อโฟลเดอร์แล้วพิมพ์ cmd จะขึ้นเป็นหน้าดังกล่าว
+
+8. พิมพ์ "npx create-react-app project-name" แล้วกด enter (project-name คือชื่องาน)
+
+9. เมื่อขึ้นข้อความนี้ พิมพ์ y แล้วกด enter
+
+10. เมื่อเสร็จแล้วจะมีข้อความขึ้นตามรูป
+
+11. ออกจาก cmd กลับมาที่โฟลเดอร์ที่สร้าง จะเจอโฟลเดอร์ใหม่เป็นชื่อเดียวกันกับ project-name ในข้อ 8
+
+12. ออกจาก file เปิด Visual Studio Code
+
+13. open folder react-project
+
+14. กด ...>terminal>new terminal จะเป็นดังรูป
+
+15. พิมพ์ "cd project-name" (project-name ที่ตั้งในข้อ 8) กด enter
+
+16. พิมพ์ "npm start" แล้วกด enter
+
+17. จะขึ้นหน้าจอเป็นบราวเซอร์ดังรูป
+
+18. เมื่อกลับมาที่ VS code จะเห็นคำว่า successfully เป็นอันเสร็จสิ้น
+
 # Software Tools and Library
 
