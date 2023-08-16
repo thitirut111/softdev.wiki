@@ -142,7 +142,7 @@
 ![IMG_2278](https://github.com/s6501012610033/softdev/assets/142325369/4d529543-bee3-42d7-ab3a-8eda9277d0e0)
 
 4. กด next ไปเรื่อยจนหน้าสุดท้ายให้กด install
-![IMG_2279](https://github.com/s6501012610033/softdev/assets/142325369/54017b5f-658a-403d-a71a-5e2acbc8c6ff)
+![IMG_2279](https://github.com/s6501012610033/softdev/assets/142325369/457acdc2-d9ea-4dec-bbb9-dd1338dd88c0)
 
 5. เมื่อ install เสร็จสิ้น กด finish
 ![IMG_2280](https://github.com/s6501012610033/softdev/assets/142325369/ddff2cc2-5823-4f7b-bb6d-890b45ca4515)
