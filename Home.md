@@ -141,7 +141,7 @@
 ![IMG_2277](https://github.com/s6501012610033/softdev/assets/142325369/fae139dc-e9ed-41e9-ae24-f01930ef7fab)
 ![IMG_2278](https://github.com/s6501012610033/softdev/assets/142325369/4d529543-bee3-42d7-ab3a-8eda9277d0e0)
 
-4. กด next ไปเรื่อยจนหน้าสุดท้ายให้กด install
+4. กด next ไปเรื่อยๆ จนหน้าสุดท้ายให้กด install
 ![IMG_2279](https://github.com/s6501012610033/softdev/assets/142325369/457acdc2-d9ea-4dec-bbb9-dd1338dd88c0)
 
 5. เมื่อ install เสร็จสิ้น กด finish
@@ -150,7 +150,7 @@
 6. สร้างโฟลเดอร์ใหม่ขึ้นมา (คลิกขวาในที่โล่ง>new>folder>ตั้งชื่อให้เรียบร้อย)
 ![IMG_2282](https://github.com/s6501012610033/softdev/assets/142325369/6cd22f4e-f0a4-4572-8160-d47121556dca)
 
-7. กดตรงชื่อโฟลเดอร์แล้วพิมพ์ cmd จะขึ้นเป็นหน้าดังกล่าว
+7. เข้าไปในโฟลเดอร์ที่สร้างแล้วกดตรงชื่อโฟลเดอร์แล้วพิมพ์ cmd จะขึ้นเป็นหน้าดังกล่าว
 ![IMG_2283](https://github.com/s6501012610033/softdev/assets/142325369/e30abae2-be12-4bab-bba2-cfeea5c4f448)
 
 ![IMG_2284](https://github.com/s6501012610033/softdev/assets/142325369/29659f5f-9eb7-4d80-9a6d-01eb43c23838)
@@ -173,7 +173,7 @@
 
 12. ออกจาก file เปิด Visual Studio Code
 
-13. open folder react-project
+13. เปิด folder react-project (file>open folder>react-project)
 ![IMG_2291](https://github.com/s6501012610033/softdev/assets/142325369/bf470010-a85a-4d41-a1c0-519724d50baa)
 ![IMG_2292](https://github.com/s6501012610033/softdev/assets/142325369/9d3bef50-77a4-4eb6-81ab-7df17f0203fc)
 
