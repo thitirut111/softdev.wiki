@@ -132,10 +132,10 @@
 ### React
 ### วิธีการสมัคร (Registration)
 1. เข้าไปที่เว็บไซต์ https://nodejs.org/en/download/current กด download version ที่ต้องการ
-![IMG_2274](https://github.com/s6501012610033/softdev/assets/142325369/e6ea21e1-33be-4708-80e9-d6e3c1ff5294)
+![IMG_2274](https://github.com/s6501012610033/softdev/assets/142325369/11d05880-a1ef-44a9-bb5f-64fff6041bdf)
 
 2. เมื่อ download เรียบร้อย ให้กดเปิดขึ้นมา
-![IMG_2276](https://github.com/s6501012610033/softdev/assets/142325369/3a9f1610-8260-41fb-8437-38c82a1af76a)
+![IMG_2276](https://github.com/s6501012610033/softdev/assets/142325369/28657969-65d8-41e4-94cb-a59d7f4c1490)
 
 3. กด next, accept terms in the License Agreement จะแสดงหน้าต่างที่บอกตำแหน่งไฟล์
 ![IMG_2277](https://github.com/s6501012610033/softdev/assets/142325369/fae139dc-e9ed-41e9-ae24-f01930ef7fab)
