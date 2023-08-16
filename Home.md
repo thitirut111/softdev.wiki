@@ -76,18 +76,15 @@
 ![1TKxs65pJ8EyFm5uvqbphmuRzxq_LocWK=w238-h178-p-k-nu-iv2](https://github.com/s6501012610033/softdev/assets/142325369/e210dd41-8002-45a4-a0c5-f8787db650fb)
 
 8. หมุนให้ภาพทางด้านขวาหันไปทิศทางเดียวกับที่ภาพทางด้านซ้ายชี้ไป แล้วกด Submit
-
 ![1ItRDhhd7Fy1p-jsEy6Rk9Pn7vNwjuO9O=w238-h178-p-k-nu-iv2](https://github.com/s6501012610033/softdev/assets/142325369/3ce31a17-f5db-43d0-ab7a-46dbacc37a62)
 
 9. เลือกว่าต้องการ Stay sign in หรือไม่ เมื่อเข้า Onedrive ครั้งหน้าจะได้ไม่ต้องลงชื่อเข้าใช้อีกครั้ง
-
 ![1F-5V0OZw5vCyFipCCJJ8HzQBEAiweTkb=w238-h178-p-k-nu-iv2](https://github.com/s6501012610033/softdev/assets/142325369/8c6be8ef-484c-4b4f-8d63-4476cfe0fa2c)
 
 10. อ่านเนื้อหาทั้ง 3 หน้าแล้วกด Let's get start
 ![1SplNxvspb2IYLAoIkjboGtqIJRcOgoRE=w238-h178-p-k-nu-iv2](https://github.com/s6501012610033/softdev/assets/142325369/4017c757-5bcd-4066-ba2e-2a4b0331ef54)
 
 11. เสร็จสิ้น
-
 ![1IBS4iAUoVFQCB1xy8vJaRTlfamw-a3iC=w238-h178-p-k-nu-iv2](https://github.com/s6501012610033/softdev/assets/142325369/b8f0678b-5c6e-4946-a29d-92db9f55ba42)
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
