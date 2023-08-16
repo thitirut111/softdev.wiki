@@ -132,40 +132,66 @@
 ### React
 ### วิธีการสมัคร (Registration)
 1. เข้าไปที่เว็บไซต์ https://nodejs.org/en/download/current กด download version ที่ต้องการ
+![IMG_2274](https://github.com/s6501012610033/softdev/assets/142325369/e6ea21e1-33be-4708-80e9-d6e3c1ff5294)
 
 2. เมื่อ download เรียบร้อย ให้กดเปิดขึ้นมา
+![IMG_2276](https://github.com/s6501012610033/softdev/assets/142325369/3a9f1610-8260-41fb-8437-38c82a1af76a)
 
 3. กด next, accept terms in the License Agreement จะแสดงหน้าต่างที่บอกตำแหน่งไฟล์
+![IMG_2277](https://github.com/s6501012610033/softdev/assets/142325369/fae139dc-e9ed-41e9-ae24-f01930ef7fab)
+![IMG_2278](https://github.com/s6501012610033/softdev/assets/142325369/4d529543-bee3-42d7-ab3a-8eda9277d0e0)
 
 4. กด next ไปเรื่อยจนหน้าสุดท้ายให้กด install
+![IMG_2279](https://github.com/s6501012610033/softdev/assets/142325369/54017b5f-658a-403d-a71a-5e2acbc8c6ff)
 
 5. เมื่อ install เสร็จสิ้น กด finish
+![IMG_2280](https://github.com/s6501012610033/softdev/assets/142325369/ddff2cc2-5823-4f7b-bb6d-890b45ca4515)
 
-6. สร้างโฟลเดอร์ใหม่ขึ้นมา
+6. สร้างโฟลเดอร์ใหม่ขึ้นมา (คลิกขวาในที่โล่ง>new>folder>ตั้งชื่อให้เรียบร้อย)
+![IMG_2282](https://github.com/s6501012610033/softdev/assets/142325369/6cd22f4e-f0a4-4572-8160-d47121556dca)
 
 7. กดตรงชื่อโฟลเดอร์แล้วพิมพ์ cmd จะขึ้นเป็นหน้าดังกล่าว
+![IMG_2283](https://github.com/s6501012610033/softdev/assets/142325369/e30abae2-be12-4bab-bba2-cfeea5c4f448)
 
-8. พิมพ์ "npx create-react-app project-name" แล้วกด enter (project-name คือชื่องาน)
+![IMG_2284](https://github.com/s6501012610033/softdev/assets/142325369/29659f5f-9eb7-4d80-9a6d-01eb43c23838)
+
+![IMG_2285](https://github.com/s6501012610033/softdev/assets/142325369/2dcec9fd-5305-446d-935e-0e816a595826)
+
+8. พิมพ์ "npx create-react-app project-name" แล้วกด enter (project-name คือชื่องาน ในที่นี้ใช้ชื่อ project-app)
+![IMG_2286](https://github.com/s6501012610033/softdev/assets/142325369/48992af0-d6e8-4031-abcc-8d4ea598a611)
+
 
 9. เมื่อขึ้นข้อความนี้ พิมพ์ y แล้วกด enter
+![IMG_2287](https://github.com/s6501012610033/softdev/assets/142325369/b1d4d676-708b-4306-9312-47275ead0a40)
+![IMG_2288](https://github.com/s6501012610033/softdev/assets/142325369/95a67153-ed39-429b-80e9-95577a1d22c3)
 
 10. เมื่อเสร็จแล้วจะมีข้อความขึ้นตามรูป
+![IMG_2289](https://github.com/s6501012610033/softdev/assets/142325369/60a7e1ee-d484-4553-81ea-867f18bfe9cb)
 
 11. ออกจาก cmd กลับมาที่โฟลเดอร์ที่สร้าง จะเจอโฟลเดอร์ใหม่เป็นชื่อเดียวกันกับ project-name ในข้อ 8
+![IMG_2290](https://github.com/s6501012610033/softdev/assets/142325369/7cbb10d8-3f6d-4711-91ca-1413ec87bbf8)
 
 12. ออกจาก file เปิด Visual Studio Code
 
 13. open folder react-project
+![IMG_2291](https://github.com/s6501012610033/softdev/assets/142325369/bf470010-a85a-4d41-a1c0-519724d50baa)
+![IMG_2292](https://github.com/s6501012610033/softdev/assets/142325369/9d3bef50-77a4-4eb6-81ab-7df17f0203fc)
 
 14. กด ...>terminal>new terminal จะเป็นดังรูป
+![IMG_2293](https://github.com/s6501012610033/softdev/assets/142325369/53bfceb7-7c37-4d61-9b9a-0497d87695f4)
+![IMG_2294](https://github.com/s6501012610033/softdev/assets/142325369/1b3c162e-b1e6-4904-ba06-4a13b7681ad2)
 
 15. พิมพ์ "cd project-name" (project-name ที่ตั้งในข้อ 8) กด enter
+![IMG_2295](https://github.com/s6501012610033/softdev/assets/142325369/917db2b2-e195-45e6-9434-64ec47ef5a1a)
 
 16. พิมพ์ "npm start" แล้วกด enter
+![IMG_2296](https://github.com/s6501012610033/softdev/assets/142325369/0b9eb1e5-bdce-4137-b652-af0a2b99e318)
 
 17. จะขึ้นหน้าจอเป็นบราวเซอร์ดังรูป
+![IMG_2297](https://github.com/s6501012610033/softdev/assets/142325369/a8bec030-4f74-4168-98d7-8ec719dcc78d)
 
 18. เมื่อกลับมาที่ VS code จะเห็นคำว่า successfully เป็นอันเสร็จสิ้น
+![IMG_2298](https://github.com/s6501012610033/softdev/assets/142325369/1799097b-95d0-4fcc-9699-5e9c5a8ed402)
 
 # Software Tools and Library
 
