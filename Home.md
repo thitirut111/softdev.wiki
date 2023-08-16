@@ -21,6 +21,16 @@
 6. เมื่อตั้งค่าทุกอย่างเรียบร้อยแล้ว จะปรากฏหน้าต่างดังรูป  
 ![IMG_2254](https://github.com/s6501012610033/softdev/assets/142325369/87dafbab-bbf1-4449-a42c-f7bf8d963a18)
 
+### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
+การสร้าง wiki
+1. จากหน้า home ให้กด create repository ทางด้านซ้าย
+2. เมื่อกดเข้าไปแล้ว กรอก repository name เลือกสร้างแบบ public และกด create repository (หากเป็น private จะไม่สามารถสร้าง wiki ได้)
+3. เมื่อกด create repository จะปรากฏหน้าต่างดังรูป ให้กด wiki
+4. กด create the first page
+5. เมื่อเสร็จสิ้นให้กด save page ที่มุมขวาล่าง
+6. ในกรณีที่ต้องการเพิ่ม collaborators ให้เลือกเมนู settings
+7. เลือกเมนู collaborators และกด add people
+8. ใส่ username/full name/email แลำกด add
 # Cloud for App Deployment
 ### **One drive**
 ### วิธีการสมัคร (Registration)
