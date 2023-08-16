@@ -9,105 +9,122 @@
 ### Github
 ### วิธีการสมัคร (Registration)
 1. เข้าไปที่เว็บไซต์ https://github.com
-![IMG_2242](https://github.com/s6501012610033/softdev/assets/142325369/9ea8b4c3-1780-4351-bb20-da386d61542b)
+![GithubRegistration1](https://github.com/s6501012610033/softdev/assets/142325369/9ea8b4c3-1780-4351-bb20-da386d61542b)
 2. กด sign up ด้านมุมขวาบน
 
-![IMG_2243](https://github.com/s6501012610033/softdev/assets/142325369/3947e495-97a2-4e52-b396-ff8e12798719)
+![GithubRegistration2](https://github.com/s6501012610033/softdev/assets/142325369/3947e495-97a2-4e52-b396-ff8e12798719)
 
 3. กรอก email, สร้าง password และ username, เลือกว่าจะรับข่าวสารผ่านทาง email หรือไม่, verify, และกด create account
-![IMG_2249](https://github.com/s6501012610033/softdev/assets/142325369/96908976-f3d2-4693-9f9f-7b816be6e64d)
+![GithubRegistration3](https://github.com/s6501012610033/softdev/assets/142325369/96908976-f3d2-4693-9f9f-7b816be6e64d)
 
 4. กรอก code ที่จะส่งมาทาง email
 
-![IMG_2252](https://github.com/s6501012610033/softdev/assets/142325369/53e658f0-a102-4798-a375-8d67ea7a4924)
+![GithubRegistration4](https://github.com/s6501012610033/softdev/assets/142325369/53e658f0-a102-4798-a375-8d67ea7a4924)
 
 5. ในส่วนนี้สามารถเลือกตอบ โดยจะเป็นตัวช่วยในการเลือกใข้เครื่องมือ หรือสามารถกด skip personalization ด้านล่างได้
-![IMG_2253](https://github.com/s6501012610033/softdev/assets/142325369/00f8cb6a-16e1-46e2-93b4-2cf8e0bd4f09)
+![GithubRegistration5](https://github.com/s6501012610033/softdev/assets/142325369/00f8cb6a-16e1-46e2-93b4-2cf8e0bd4f09)
 
 
 6. เมื่อตั้งค่าทุกอย่างเรียบร้อยแล้ว จะปรากฏหน้าต่างดังรูป  
-![IMG_2254](https://github.com/s6501012610033/softdev/assets/142325369/87dafbab-bbf1-4449-a42c-f7bf8d963a18)
+![GithubRegistration6](https://github.com/s6501012610033/softdev/assets/142325369/87dafbab-bbf1-4449-a42c-f7bf8d963a18)
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 การสร้าง wiki
 1. จากหน้า home ให้กด create repository ทางด้านซ้าย
-![IMG_2254](https://github.com/s6501012610033/softdev/assets/142325369/5a19e9f9-c90c-4dda-aa11-9d35907d17f0)
+![GithubConfiguration1](https://github.com/s6501012610033/softdev/assets/142325369/5a19e9f9-c90c-4dda-aa11-9d35907d17f0)
 
 2. เมื่อกดเข้าไปแล้ว กรอก repository name เลือกสร้างแบบ public และกด create repository (หากเป็น private จะไม่สามารถสร้าง wiki ได้)
-![IMG_2255](https://github.com/s6501012610033/softdev/assets/142325369/5414172e-a7eb-48b5-98e6-bb9018b04aa1)
+![GithubConfiguration2](https://github.com/s6501012610033/softdev/assets/142325369/5414172e-a7eb-48b5-98e6-bb9018b04aa1)
 
 3. เมื่อกด create repository จะปรากฏหน้าต่างดังรูป ให้กด wiki
-![IMG_2259](https://github.com/s6501012610033/softdev/assets/142325369/d19a0603-6dde-4e51-bd5d-f2bf170d3a9f)
+![GithubConfiguration3](https://github.com/s6501012610033/softdev/assets/142325369/d19a0603-6dde-4e51-bd5d-f2bf170d3a9f)
 
 4. กด create the first page จะปรากฏหน้าต่างดังรูป
-![IMG_2260](https://github.com/s6501012610033/softdev/assets/142325369/c69263b1-c5b9-4eb9-83d7-973aa1dbe694)
+![GithubConfiguration4](https://github.com/s6501012610033/softdev/assets/142325369/c69263b1-c5b9-4eb9-83d7-973aa1dbe694)
 
 5. เมื่อเสร็จสิ้นให้กด save page ที่มุมขวาล่าง
-![IMG_2260](https://github.com/s6501012610033/softdev/assets/142325369/ba6e447d-a53d-409d-a259-4eecf342722a)
+![GithubConfiguration5](https://github.com/s6501012610033/softdev/assets/142325369/ba6e447d-a53d-409d-a259-4eecf342722a)
 
 6. ในกรณีที่ต้องการเพิ่ม collaborators ให้เลือกเมนู settings
-![IMG_2256](https://github.com/s6501012610033/softdev/assets/142325369/ee7210e8-192e-4615-b1da-e71e4ea5b559)
+![GithubConfiguration6](https://github.com/s6501012610033/softdev/assets/142325369/ee7210e8-192e-4615-b1da-e71e4ea5b559)
 
 7. เลือกเมนู collaborators และกด add people
-![IMG_2257](https://github.com/s6501012610033/softdev/assets/142325369/85bc7fc6-0b62-4b9a-a1fd-9d4267321518)
+![GithubConfiguration7](https://github.com/s6501012610033/softdev/assets/142325369/85bc7fc6-0b62-4b9a-a1fd-9d4267321518)
 
 8. ใส่ username/full name/email แลำกด add
-![IMG_2258](https://github.com/s6501012610033/softdev/assets/142325369/d9ba6d12-3bbb-4666-b5e9-76f954751fb6)
+![GithubConfiguration8](https://github.com/s6501012610033/softdev/assets/142325369/d9ba6d12-3bbb-4666-b5e9-76f954751fb6)
 
 9. Collaborators ที่ถูกส่งคำเชิญไป สามารถกดรับคำเชิญได้ที่เมนู notifications>>inbox
-![IMG_2261](https://github.com/s6501012610033/softdev/assets/142325369/f4cc95c8-2b68-4588-89fc-815cd6b6c1a5)
+![GithubConfiguration9](https://github.com/s6501012610033/softdev/assets/142325369/f4cc95c8-2b68-4588-89fc-815cd6b6c1a5)
 
 # Cloud for App Deployment
 ### **One drive**
 ### วิธีการสมัคร (Registration)
 1. ไปที่ [เว็บไซต์ของ Onedrive](https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage) แล้วกด Try for free เพื่อไปที่หน้า Create account
-![IMG_2262](https://github.com/s6501012610033/softdev/assets/142325369/4c35260a-0417-4b15-be23-9c78ebd77178)
+![OnedriveRegistration1](https://github.com/s6501012610033/softdev/assets/142325369/4c35260a-0417-4b15-be23-9c78ebd77178)
 
 2. กด Get a new email address เพื่อสร้างอีเมลใหม่
-![IMG_2263](https://github.com/s6501012610033/softdev/assets/142325369/6c1bd6d5-329b-4278-a92e-921594ed7a7f)
+![OnedriveRegistration2](https://github.com/s6501012610033/softdev/assets/142325369/6c1bd6d5-329b-4278-a92e-921594ed7a7f)
 
 3. พิมพ์ email address ที่ต้องการแล้วกด Next
-![IMG_2264](https://github.com/s6501012610033/softdev/assets/142325369/57ce5e28-b0ab-4c37-966e-0bef72538502)
+![OnedriveRegistration3](https://github.com/s6501012610033/softdev/assets/142325369/57ce5e28-b0ab-4c37-966e-0bef72538502)
 
 4. พิมพ์ password ที่ต้องการแล้วกด Next
-![IMG_2265](https://github.com/s6501012610033/softdev/assets/142325369/4c648d03-0022-4ebf-8968-9b5ad2a6ae73)
+![OnedriveRegistration4](https://github.com/s6501012610033/softdev/assets/142325369/4c648d03-0022-4ebf-8968-9b5ad2a6ae73)
 
 5. พิมพ์ชื่อ-สกุล แล้วกด Next
-![IMG_2266](https://github.com/s6501012610033/softdev/assets/142325369/599d437a-b8e0-4973-8ca2-2586d8f9823c)
+![OnedriveRegistration5](https://github.com/s6501012610033/softdev/assets/142325369/599d437a-b8e0-4973-8ca2-2586d8f9823c)
 
 6. เลือกประเทศและวันเกิด แล้วกด Next
-![IMG_2267](https://github.com/s6501012610033/softdev/assets/142325369/31d006fb-49a2-408c-b86f-8a7c144e7732)
+![OnedriveRegistration6](https://github.com/s6501012610033/softdev/assets/142325369/31d006fb-49a2-408c-b86f-8a7c144e7732)
 
 7. กด Next เพื่อไปหน้ายืนยันตัวตนว่าไม่ใช่หุ่นยนต์
-![IMG_2268](https://github.com/s6501012610033/softdev/assets/142325369/2bbabeed-ad24-4aab-9303-bb830d8e0098)
+![OnedriveRegistration7](https://github.com/s6501012610033/softdev/assets/142325369/2bbabeed-ad24-4aab-9303-bb830d8e0098)
 
 8. หมุนให้ภาพทางด้านขวาหันไปทิศทางเดียวกับที่ภาพทางด้านซ้ายชี้ไป แล้วกด Submit
-![IMG_2269](https://github.com/s6501012610033/softdev/assets/142325369/440f2de2-9fd5-406e-9797-a535590c2d4b)
+![OnedriveRegistration8](https://github.com/s6501012610033/softdev/assets/142325369/440f2de2-9fd5-406e-9797-a535590c2d4b)
 
 9. เลือกว่าต้องการ Stay sign in หรือไม่ เมื่อเข้า Onedrive ครั้งหน้าจะได้ไม่ต้องลงชื่อเข้าใช้อีกครั้ง
-![IMG_2270](https://github.com/s6501012610033/softdev/assets/142325369/dbb08be7-d2b9-46ce-9e7b-c17632cc2846)
+![OnedriveRegistration9](https://github.com/s6501012610033/softdev/assets/142325369/dbb08be7-d2b9-46ce-9e7b-c17632cc2846)
 
 10. อ่านเนื้อหาทั้ง 3 หน้าแล้วกด Let's get start
-![IMG_2271](https://github.com/s6501012610033/softdev/assets/142325369/6159d0d5-46c0-4067-ada6-7f4af0a463d1)
+![OnedriveRegistration10](https://github.com/s6501012610033/softdev/assets/142325369/6159d0d5-46c0-4067-ada6-7f4af0a463d1)
 
 11. เสร็จสิ้น
-![IMG_2272](https://github.com/s6501012610033/softdev/assets/142325369/ac932aba-2dba-4b70-8329-2678e2628c60)
+![OnedriveRegistration11](https://github.com/s6501012610033/softdev/assets/142325369/ac932aba-2dba-4b70-8329-2678e2628c60)
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 
 1. กด New >> Folder เพื่อสร้างโฟลเดอร์ใหม่
-![cs1](https://github.com/s6501012610033/softdev/assets/142330962/7ec98cd7-6f79-467e-98f1-79b2d1a42fd9)
+![OnedriveConfiguration1](https://github.com/s6501012610033/softdev/assets/142330962/7ec98cd7-6f79-467e-98f1-79b2d1a42fd9)
 
 2. พิมพ์ชื่อ Folder ที่ต้องการแล้วกด Create
-![cs2](https://github.com/s6501012610033/softdev/assets/142330962/5f22059e-b370-4680-9657-4fc670ad4630)
+![OnedriveConfiguration2](https://github.com/s6501012610033/softdev/assets/142330962/5f22059e-b370-4680-9657-4fc670ad4630)
 
 3. กดที่ปุ่มแชร์ของโฟลเดอร์ที่ต้องการแชร์
-![cs3](https://github.com/s6501012610033/softdev/assets/142330962/36bcfef2-25f6-4876-8a25-da1a507aec82)
+![OnedriveConfiguration3](https://github.com/s6501012610033/softdev/assets/142330962/36bcfef2-25f6-4876-8a25-da1a507aec82)
 
 4. พิมพ์อีเมลของเพื่อนร่วมทีม แล้วกด Send หรือ Copy link เพื่อแชร์ให้เพื่อนร่วมทีม
-![cs4](https://github.com/s6501012610033/softdev/assets/142330962/03114981-71b7-4b6a-bc00-0067ddf8533e)
+![OnedriveConfiguration4](https://github.com/s6501012610033/softdev/assets/142330962/03114981-71b7-4b6a-bc00-0067ddf8533e)
 
 # Development Framework 
+### VScode
+### วิธีการสมัคร (Registration)
+1. ไปที่ https://code.visualstudio.com/ แล้วกดปุ่ม Download for Windows และเลือกเวอร์ชั่นที่เหมาะสมกับโปรแกรมของตนเอง
+![VScodeRegistration1](https://github.com/s6501012610033/softdev/assets/142330962/f3c5b6d0-8516-4f0f-bc59-9b9bd81d48d3)
 
+2. กดที่ VSCodeUserSetup-x64-1.81.1 ที่ดาวน์โหลดเสร็จแล้ว
+![VScodeRegistration2](https://github.com/s6501012610033/softdev/assets/142330962/9406cc6b-7109-43bc-8c4d-8a6619ce30b7)
+
+3. เลือก I accept the agreement แล้วกด Next
+![VScodeRegistration3](https://github.com/s6501012610033/softdev/assets/142330962/328bb6a0-0f82-43af-8403-8a92f2edd94b)
+
+4. เลือก Additional Task ที่ต้องการแล้วกด Next
+![VScodeRegistration4](https://github.com/s6501012610033/softdev/assets/142330962/48143d36-b2e5-4ea3-8166-62d0e51c2c25)
+
+5. กด Install
+![VScodeRegistration5](https://github.com/s6501012610033/softdev/assets/142330962/fe58ad20-9bda-4988-ad1b-f2db5222b71e)
+
+### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 # Software Tools and Library
 
