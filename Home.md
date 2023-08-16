@@ -1,7 +1,13 @@
 # Source Code depository หรือ Source Code Code Control
 ### Github
 ### วิธีการสมัคร (Registration)
-1. 
+1. เข้าไปที่เว็บไซต์ https://github.com
+![IMG_2242](https://github.com/s6501012610033/softdev/assets/142325369/9ea8b4c3-1780-4351-bb20-da386d61542b)
+2. กด sign up ด้านมุมขวาบน
+3. กรอก email, สร้าง password และ username, เลือกว่าจะรับข่าวสารผ่านทาง email หรือไม่, verify, และกด create account
+4. กรอก code ที่จะส่งมาทาง email
+5. ในส่วนนี้สามารถเลือกตอบ โดยจะเป็นตัวช่วยในการเลือกใข้เครื่องมือ หรือสามารถกด skip personalization ด้านล่างได้
+6. เมื่อตั้งค่าทุกอย่างเรียบร้อยแล้ว จะปรากฏหน้าต่างดังรูป  
 # Cloud for App Deployment
 ### **One drive**
 ### วิธีการสมัคร (Registration)
@@ -34,4 +40,4 @@
 # Development Framework 
 
 # Software Tools and Library
-![IMG_2242](https://github.com/s6501012610033/softdev/assets/142325369/9ea8b4c3-1780-4351-bb20-da386d61542b)
+
