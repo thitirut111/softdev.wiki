@@ -55,7 +55,8 @@
 ### **One drive**
 ### วิธีการสมัคร (Registration)
 1. ไปที่ [เว็บไซต์ของ Onedrive](https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage) แล้วกด Try for free เพื่อไปที่หน้า Create account
-(ภาพcloud1)
+![1GzJfjlsBcUFuCp1e29wXvWkdlfr-soT2=w378-h282-p-k-nu-iv4](https://github.com/s6501012610033/softdev/assets/142325369/8e490f46-d236-4a47-99aa-6bf4d1f12fb9)
+
 2. กด Get a new email address เพื่อสร้างอีเมลใหม่
 (ภาพcloud2)
 3. พิมพ์ email address ที่ต้องการแล้วกด Next
