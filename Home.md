@@ -5,8 +5,7 @@
 * [Software Tools and Library](https://github.com/s6501012610033/softdev/wiki#software-tools-and-library)
 ***
 
-# Source Code depository หรือ Source Code Code Control
-### Github
+# Source Code depository หรือ Source Code Code Control - Github
 ### วิธีการสมัคร (Registration)
 1. เข้าไปที่เว็บไซต์ https://github.com
 ![GithubRegistration1](https://github.com/s6501012610033/softdev/assets/142325369/9ea8b4c3-1780-4351-bb20-da386d61542b)
@@ -57,8 +56,7 @@
 9. Collaborators ที่ถูกส่งคำเชิญไป สามารถกดรับคำเชิญได้ที่เมนู notifications>>inbox
 ![GithubConfiguration9](https://github.com/s6501012610033/softdev/assets/142325369/f4cc95c8-2b68-4588-89fc-815cd6b6c1a5)
 
-# Cloud for App Deployment
-### **One drive**
+# Cloud for App Deployment - One drive
 ### วิธีการสมัคร (Registration)
 1. ไปที่ [เว็บไซต์ของ Onedrive](https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage) แล้วกด Try for free เพื่อไปที่หน้า Create account
 ![OnedriveRegistration1](https://github.com/s6501012610033/softdev/assets/142325369/4c35260a-0417-4b15-be23-9c78ebd77178)
@@ -90,11 +88,12 @@
 10. อ่านเนื้อหาทั้ง 3 หน้าแล้วกด Let's get start
 ![OnedriveRegistration10](https://github.com/s6501012610033/softdev/assets/142325369/6159d0d5-46c0-4067-ada6-7f4af0a463d1)
 
-11. เสร็จสิ้น
+11. เมื่อเสร็จสิ้นแล้วจะปรากฎหน้าต่างดังรูป
 ![OnedriveRegistration11](https://github.com/s6501012610033/softdev/assets/142325369/ac932aba-2dba-4b70-8329-2678e2628c60)
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 
+วิธีการตั้งค่าเพื่อแชร์ไฟล์งานกับเพื่อนร่วมทีม
 1. กด New >> Folder เพื่อสร้างโฟลเดอร์ใหม่
 ![OnedriveConfiguration1](https://github.com/s6501012610033/softdev/assets/142330962/7ec98cd7-6f79-467e-98f1-79b2d1a42fd9)
 
@@ -107,9 +106,11 @@
 4. พิมพ์อีเมลของเพื่อนร่วมทีม แล้วกด Send หรือ Copy link เพื่อแชร์ให้เพื่อนร่วมทีม
 ![OnedriveConfiguration4](https://github.com/s6501012610033/softdev/assets/142330962/03114981-71b7-4b6a-bc00-0067ddf8533e)
 
-# Development Framework 
-### VScode
+# Development Framework - Visual Studio Code
 ### วิธีการสมัคร (Registration)
+
+### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
+
 1. ไปที่ https://code.visualstudio.com/ แล้วกดปุ่ม Download for Windows และเลือกเวอร์ชั่นที่เหมาะสมกับโปรแกรมของตนเอง
 ![VScodeRegistration1](https://github.com/s6501012610033/softdev/assets/142330962/f3c5b6d0-8516-4f0f-bc59-9b9bd81d48d3)
 
@@ -125,9 +126,6 @@
 5. กด Install
 
 ![VScodeRegistration5](https://github.com/s6501012610033/softdev/assets/142330962/fe58ad20-9bda-4988-ad1b-f2db5222b71e)
-
-
-### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 
 ### React
 ### วิธีการสมัคร (Registration)
