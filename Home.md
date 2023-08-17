@@ -51,7 +51,7 @@
 7. เลือกเมนู collaborators และกด add people
 ![GithubConfiguration7](https://github.com/s6501012610033/softdev/assets/142325369/85bc7fc6-0b62-4b9a-a1fd-9d4267321518)
 
-8. ใส่ username/full name/email แลำกด add
+8. ใส่ username/full name/email แล้วกด add
 ![GithubConfiguration8](https://github.com/s6501012610033/softdev/assets/142325369/d9ba6d12-3bbb-4666-b5e9-76f954751fb6)
 
 9. Collaborators ที่ถูกส่งคำเชิญไป สามารถกดรับคำเชิญได้ที่เมนู notifications>>inbox
@@ -126,8 +126,13 @@
 ![VScodeRegistration4](https://github.com/s6501012610033/softdev/assets/142330962/48143d36-b2e5-4ea3-8166-62d0e51c2c25)
 
 5. กด Install
-
 ![VScodeRegistration5](https://github.com/s6501012610033/softdev/assets/142330962/fe58ad20-9bda-4988-ad1b-f2db5222b71e)
+
+6. กด Finish เพื่อเสร็จสิ้น
+![VScodeRegistration6](https://github.com/s6501012610033/softdev/assets/142330962/0dfe6300-4f8a-4345-bae2-b05d49687d85)
+
+7. เมื่อติดตั้งเรียบร้อยจะปรากฏหน้าต่างดังรูป
+![VScodeRegistration7](https://github.com/s6501012610033/softdev/assets/142330962/c31a0e4d-0861-475a-8b1d-12b9630cb5f3)
 
 ### React
 ### วิธีการสมัคร (Registration)
