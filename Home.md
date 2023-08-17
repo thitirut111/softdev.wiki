@@ -1,8 +1,8 @@
 สารบัญ
-* [ Source Code depository หรือ Source Code Control](https://github.com/s6501012610033/softdev/wiki#source-code-depository-%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD-source-code-code-control)
-* [Cloud for App Deployment](https://github.com/s6501012610033/softdev/wiki#cloud-for-app-deployment)
-* [Development Framework ](https://github.com/s6501012610033/softdev/wiki#development-framework)
-* [Software Tools and Library](https://github.com/s6501012610033/softdev/wiki#software-tools-and-library)
+* [ Source Code depository หรือ Source Code Control - Github](https://github.com/s6501012610033/softdev/wiki#source-code-depository-%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD-source-code-code-control)
+* [Cloud for App Deployment - Onedrive](https://github.com/s6501012610033/softdev/wiki#cloud-for-app-deployment)
+* [Development Framework - Visual Studio Code](https://github.com/s6501012610033/softdev/wiki#development-framework)
+* [Software Tools and Library - Python](https://github.com/s6501012610033/softdev/wiki#software-tools-and-library)
 ***
 
 # Source Code depository หรือ Source Code Code Control - Github
