@@ -211,5 +211,5 @@
 ![PythonRegistration3](https://github.com/s6501012610033/softdev/assets/142330962/9b02807b-71cc-4286-89f5-18faa9408396)
 
 4. ดาวน์โหลดเสร็จสิ้น
-![PythonRegistration4](https://github.com/s6501012610033/softdev/assets/142330962/67ce7b96-2eaa-4b99-a898-b5a4f4254652)
+![PythonRegistration4](https://github.com/s6501012610033/softdev/assets/142330962/67ce7b96-2eaa-4b99-a898-b5a4f4254652) 
 
