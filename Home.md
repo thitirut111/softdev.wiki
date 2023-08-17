@@ -217,5 +217,8 @@
 3. เลือก location ที่ต้องการ
 ![PythonConfiguration3](https://github.com/s6501012610033/softdev/assets/142330962/9b02807b-71cc-4286-89f5-18faa9408396)
 
-4. เมื่อดาวน์โหลดเสร็จสิ้นจะขึ้นหน้าต่างดังกล่าว
+4. เมื่อดาวน์โหลดเสร็จสิ้นจะขึ้นหน้าต่างดังภาพ
 ![PythonConfiguration4](https://github.com/s6501012610033/softdev/assets/142330962/67ce7b96-2eaa-4b99-a898-b5a4f4254652) 
+
+5. สามารถใช้ Python ใน Visual Studio Code ได้แล้วดังภาพ
+![PythonConfiguration5](https://github.com/s6501012610033/softdev/assets/142330962/bb09bdfb-ebc1-4e11-9c48-bde54d3379eb)
