@@ -92,7 +92,6 @@
 ![OnedriveRegistration11](https://github.com/s6501012610033/softdev/assets/142325369/ac932aba-2dba-4b70-8329-2678e2628c60)
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
-
 วิธีการตั้งค่าเพื่อแชร์ไฟล์งานกับเพื่อนร่วมทีม
 1. กด New >> Folder เพื่อสร้างโฟลเดอร์ใหม่
 ![OnedriveConfiguration1](https://github.com/s6501012610033/softdev/assets/142330962/7ec98cd7-6f79-467e-98f1-79b2d1a42fd9)
@@ -199,7 +198,7 @@
 # Software Tools and Library
 ### Python
 ### วิธีการสมัคร (Registration) 
-
+* ไม่ต้องสมัครเพื่อใช้งาน
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 1. สำหรับ Windows ไปที่เว็บไซต์ [https://www.python.org/downloads/](python.org) แล้วกด Download Python เวอร์ชั่นล่าสุด
