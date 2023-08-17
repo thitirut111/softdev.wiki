@@ -1,11 +1,12 @@
 สารบัญ
 * [ Source Code depository หรือ Source Code Control - Github](https://github.com/s6501012610033/softdev/wiki#source-code-depository-%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD-source-code-code-control)
-* [Cloud for App Deployment - Onedrive](https://github.com/s6501012610033/softdev/wiki#cloud-for-app-deployment)
-* [Development Framework - Visual Studio Code](https://github.com/s6501012610033/softdev/wiki#development-framework)
+* [Cloud for App Deployment - One drive](https://github.com/s6501012610033/softdev/wiki#cloud-for-app-deployment)
+* [Development Framework - Visual Studio Code,React](https://github.com/s6501012610033/softdev/wiki#development-framework)
 * [Software Tools and Library - Python](https://github.com/s6501012610033/softdev/wiki#software-tools-and-library)
 ***
 
-# Source Code depository หรือ Source Code Code Control - Github
+# Source Code depository หรือ Source Code Code Control
+### Github
 ### วิธีการสมัคร (Registration)
 1. เข้าไปที่เว็บไซต์ https://github.com
 ![GithubRegistration1](https://github.com/s6501012610033/softdev/assets/142325369/9ea8b4c3-1780-4351-bb20-da386d61542b)
@@ -56,7 +57,8 @@
 9. Collaborators ที่ถูกส่งคำเชิญไป สามารถกดรับคำเชิญได้ที่เมนู notifications>>inbox
 ![GithubConfiguration9](https://github.com/s6501012610033/softdev/assets/142325369/f4cc95c8-2b68-4588-89fc-815cd6b6c1a5)
 
-# Cloud for App Deployment - One drive
+# Cloud for App Deployment
+### One drive
 ### วิธีการสมัคร (Registration)
 1. ไปที่ [เว็บไซต์ของ Onedrive](https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage) แล้วกด Try for free เพื่อไปที่หน้า Create account
 ![OnedriveRegistration1](https://github.com/s6501012610033/softdev/assets/142325369/4c35260a-0417-4b15-be23-9c78ebd77178)
