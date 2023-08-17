@@ -109,28 +109,28 @@
 ### Visual Studio Code
 ### วิธีการสมัคร (Registration)
 * ไม่จำเป็นต้องสมัครเพื่อใช้งาน Visual Studio Code
-### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 
+### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 1. ไปที่ https://code.visualstudio.com/ แล้วกดปุ่ม Download for Windows และเลือกเวอร์ชั่นที่เหมาะสมกับโปรแกรมของตนเอง
-![VScodeRegistration1](https://github.com/s6501012610033/softdev/assets/142330962/f3c5b6d0-8516-4f0f-bc59-9b9bd81d48d3)
+![VScodeConfiguration1](https://github.com/s6501012610033/softdev/assets/142330962/f3c5b6d0-8516-4f0f-bc59-9b9bd81d48d3)
 
 2. กดที่ VSCodeUserSetup-x64-1.81.1 ที่ดาวน์โหลดเสร็จแล้ว
-![VScodeRegistration2](https://github.com/s6501012610033/softdev/assets/142330962/9406cc6b-7109-43bc-8c4d-8a6619ce30b7)
+![VScodeConfiguration2](https://github.com/s6501012610033/softdev/assets/142330962/9406cc6b-7109-43bc-8c4d-8a6619ce30b7)
 
 3. เลือก I accept the agreement แล้วกด Next
-![VScodeRegistration3](https://github.com/s6501012610033/softdev/assets/142330962/328bb6a0-0f82-43af-8403-8a92f2edd94b)
+![VScodeConfiguration3](https://github.com/s6501012610033/softdev/assets/142330962/328bb6a0-0f82-43af-8403-8a92f2edd94b)
 
 4. เลือก Additional Task ที่ต้องการแล้วกด Next
-![VScodeRegistration4](https://github.com/s6501012610033/softdev/assets/142330962/48143d36-b2e5-4ea3-8166-62d0e51c2c25)
+![VScodeConfiguration4](https://github.com/s6501012610033/softdev/assets/142330962/48143d36-b2e5-4ea3-8166-62d0e51c2c25)
 
 5. กด Install
-![VScodeRegistration5](https://github.com/s6501012610033/softdev/assets/142330962/fe58ad20-9bda-4988-ad1b-f2db5222b71e)
+![VScodeConfiguration5](https://github.com/s6501012610033/softdev/assets/142330962/fe58ad20-9bda-4988-ad1b-f2db5222b71e)
 
 6. กด Finish เพื่อเสร็จสิ้น
-![VScodeRegistration6](https://github.com/s6501012610033/softdev/assets/142330962/0dfe6300-4f8a-4345-bae2-b05d49687d85)
+![VScodeConfiguration6](https://github.com/s6501012610033/softdev/assets/142330962/0dfe6300-4f8a-4345-bae2-b05d49687d85)
 
 7. เมื่อติดตั้งเรียบร้อยจะปรากฎหน้าต่างดังรูป
-![VScodeRegistration7](https://github.com/s6501012610033/softdev/assets/142330962/c31a0e4d-0861-475a-8b1d-12b9630cb5f3)
+![VScodeConfiguration7](https://github.com/s6501012610033/softdev/assets/142330962/c31a0e4d-0861-475a-8b1d-12b9630cb5f3)
 
 ### React
 ### วิธีการสมัคร (Registration)
@@ -180,8 +180,8 @@
 ![ReactRegistration132](https://github.com/s6501012610033/softdev/assets/142325369/9d3bef50-77a4-4eb6-81ab-7df17f0203fc)
 
 14. กด ...>terminal>new terminal จะเป็นดังรูป
-![ReactRegistration14](https://github.com/s6501012610033/softdev/assets/142325369/53bfceb7-7c37-4d61-9b9a-0497d87695f4)
-![IMG_2294](https://github.com/s6501012610033/softdev/assets/142325369/1b3c162e-b1e6-4904-ba06-4a13b7681ad2)
+![ReactRegistration141](https://github.com/s6501012610033/softdev/assets/142325369/53bfceb7-7c37-4d61-9b9a-0497d87695f4)
+![ReactRegistration142](https://github.com/s6501012610033/softdev/assets/142325369/1b3c162e-b1e6-4904-ba06-4a13b7681ad2)
 
 15. พิมพ์ "cd project-name" (project-name ที่ตั้งในข้อ 8) กด enter
 ![ReactRegistration15](https://github.com/s6501012610033/softdev/assets/142325369/917db2b2-e195-45e6-9434-64ec47ef5a1a)
@@ -202,14 +202,13 @@
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 1. สำหรับ Windows ไปที่เว็บไซต์ [https://www.python.org/downloads/](python.org) แล้วกด Download Python เวอร์ชั่นล่าสุด
-![PythonRegistration1](https://github.com/s6501012610033/softdev/assets/142330962/285da686-509c-4fae-a48e-62f4cba887de)
+![PythonConfiguration1](https://github.com/s6501012610033/softdev/assets/142330962/285da686-509c-4fae-a48e-62f4cba887de)
 
 2. กดที่ไฟล์ที่ดาวน์โหลดเสร็จแล้ว
-![PythonRegistration2](https://github.com/s6501012610033/softdev/assets/142330962/3f2297ab-e90e-40c2-984a-accbc0f47b21)
+![PythonConfiguration2](https://github.com/s6501012610033/softdev/assets/142330962/3f2297ab-e90e-40c2-984a-accbc0f47b21)
 
 3. เลือก location ที่ต้องการ
-![PythonRegistration3](https://github.com/s6501012610033/softdev/assets/142330962/9b02807b-71cc-4286-89f5-18faa9408396)
+![PythonConfiguration3](https://github.com/s6501012610033/softdev/assets/142330962/9b02807b-71cc-4286-89f5-18faa9408396)
 
-4. ดาวน์โหลดเสร็จสิ้น
-![PythonRegistration4](https://github.com/s6501012610033/softdev/assets/142330962/67ce7b96-2eaa-4b99-a898-b5a4f4254652) 
-
+4. เมื่อดาวน์โหลดเสร็จสิ้นจะขึ้นหน้าต่างดังกล่าว
+![PythonConfiguration4](https://github.com/s6501012610033/softdev/assets/142330962/67ce7b96-2eaa-4b99-a898-b5a4f4254652) 
