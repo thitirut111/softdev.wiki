@@ -121,12 +121,15 @@
 ![VScodeConfiguration3](https://github.com/s6501012610033/softdev/assets/142330962/328bb6a0-0f82-43af-8403-8a92f2edd94b)
 
 4. เลือก Additional Task ที่ต้องการแล้วกด Next
+
 ![VScodeConfiguration4](https://github.com/s6501012610033/softdev/assets/142330962/48143d36-b2e5-4ea3-8166-62d0e51c2c25)
 
 5. กด Install
+
 ![VScodeConfiguration5](https://github.com/s6501012610033/softdev/assets/142330962/fe58ad20-9bda-4988-ad1b-f2db5222b71e)
 
 6. กด Finish เพื่อเสร็จสิ้น
+
 ![VScodeConfiguration6](https://github.com/s6501012610033/softdev/assets/142330962/0dfe6300-4f8a-4345-bae2-b05d49687d85)
 
 7. เมื่อติดตั้งเรียบร้อยจะปรากฎหน้าต่างดังรูป
@@ -134,6 +137,10 @@
 
 ### React
 ### วิธีการสมัคร (Registration)
+* ไม่ต้องสมัครเพื่อใช้งาน
+
+### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
+
 1. เข้าไปที่เว็บไซต์ https://nodejs.org/en/download/current กด download version ที่ต้องการ
 ![ReactRegistration1](https://github.com/s6501012610033/softdev/assets/142325369/11d05880-a1ef-44a9-bb5f-64fff6041bdf)
 
