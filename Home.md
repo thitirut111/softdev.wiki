@@ -10,20 +10,18 @@
 ### วิธีการสมัคร (Registration)
 1. เข้าไปที่เว็บไซต์ https://github.com
 ![GithubRegistration1](https://github.com/s6501012610033/softdev/assets/142325369/9ea8b4c3-1780-4351-bb20-da386d61542b)
-2. กด sign up ด้านมุมขวาบน
 
+2. กด sign up ด้านมุมขวาบน
 ![GithubRegistration2](https://github.com/s6501012610033/softdev/assets/142325369/3947e495-97a2-4e52-b396-ff8e12798719)
 
 3. กรอก email, สร้าง password และ username, เลือกว่าจะรับข่าวสารผ่านทาง email หรือไม่, verify, และกด create account
 ![GithubRegistration3](https://github.com/s6501012610033/softdev/assets/142325369/96908976-f3d2-4693-9f9f-7b816be6e64d)
 
 4. กรอก code ที่จะส่งมาทาง email
-
 ![GithubRegistration4](https://github.com/s6501012610033/softdev/assets/142325369/53e658f0-a102-4798-a375-8d67ea7a4924)
 
 5. ในส่วนนี้สามารถเลือกตอบ โดยจะเป็นตัวช่วยในการเลือกใข้เครื่องมือ หรือสามารถกด skip personalization ด้านล่างได้
 ![GithubRegistration5](https://github.com/s6501012610033/softdev/assets/142325369/00f8cb6a-16e1-46e2-93b4-2cf8e0bd4f09)
-
 
 6. เมื่อตั้งค่าทุกอย่างเรียบร้อยแล้ว จะปรากฏหน้าต่างดังรูป  
 ![GithubRegistration6](https://github.com/s6501012610033/softdev/assets/142325369/87dafbab-bbf1-4449-a42c-f7bf8d963a18)
@@ -198,4 +196,17 @@
 ![ReactRegistration18](https://github.com/s6501012610033/softdev/assets/142325369/1799097b-95d0-4fcc-9699-5e9c5a8ed402)
 
 # Software Tools and Library
+### Python
+### วิธีการสมัคร (Registration) 
+1. สำหรับ Windows ไปที่เว็บไซต์ [https://www.python.org/downloads/](python.org) แล้วกด Download Python เวอร์ชั่นล่าสุด
+![PythonRegistration1](https://github.com/s6501012610033/softdev/assets/142330962/285da686-509c-4fae-a48e-62f4cba887de)
 
+2. กดที่ไฟล์ที่ดาวน์โหลดเสร็จแล้ว
+![PythonRegistration2](https://github.com/s6501012610033/softdev/assets/142330962/3f2297ab-e90e-40c2-984a-accbc0f47b21)
+
+3. เลือก location ที่ต้องการ
+![PythonRegistration3](https://github.com/s6501012610033/softdev/assets/142330962/9b02807b-71cc-4286-89f5-18faa9408396)
+
+4. 
+
+### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
