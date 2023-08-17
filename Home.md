@@ -106,9 +106,10 @@
 4. พิมพ์อีเมลของเพื่อนร่วมทีม แล้วกด Send หรือ Copy link เพื่อแชร์ให้เพื่อนร่วมทีม
 ![OnedriveConfiguration4](https://github.com/s6501012610033/softdev/assets/142330962/03114981-71b7-4b6a-bc00-0067ddf8533e)
 
-# Development Framework - Visual Studio Code
+# Development Framework
+### Visual Studio Code
 ### วิธีการสมัคร (Registration)
-
+* ไม่จำเป็นต้องสมัครเพื่อใช้งาน Visual Studio Code
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 
 1. ไปที่ https://code.visualstudio.com/ แล้วกดปุ่ม Download for Windows และเลือกเวอร์ชั่นที่เหมาะสมกับโปรแกรมของตนเอง
@@ -198,6 +199,9 @@
 # Software Tools and Library
 ### Python
 ### วิธีการสมัคร (Registration) 
+
+
+### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 1. สำหรับ Windows ไปที่เว็บไซต์ [https://www.python.org/downloads/](python.org) แล้วกด Download Python เวอร์ชั่นล่าสุด
 ![PythonRegistration1](https://github.com/s6501012610033/softdev/assets/142330962/285da686-509c-4fae-a48e-62f4cba887de)
 
@@ -207,6 +211,6 @@
 3. เลือก location ที่ต้องการ
 ![PythonRegistration3](https://github.com/s6501012610033/softdev/assets/142330962/9b02807b-71cc-4286-89f5-18faa9408396)
 
-4. 
+4. ดาวน์โหลดเสร็จสิ้น
+![PythonRegistration4](https://github.com/s6501012610033/softdev/assets/142330962/67ce7b96-2eaa-4b99-a898-b5a4f4254652)
 
-### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
