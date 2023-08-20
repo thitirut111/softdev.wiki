@@ -226,6 +226,7 @@
 ![IMG_2310](https://github.com/s6501012610033/softdev/assets/142325369/40d05bdb-9dc0-4fe2-9bca-46ddbdfa5ab5)
 
 7. เข้าไปที่เว็บไซต์ https://developer.android.com/studio กด download
+![image](https://github.com/s6501012610033/softdev/assets/142325369/b83f97ca-af4c-41a1-b837-9894215d0d2b)
 
 8. ติ้กช่อง I have read and agree with the above terms and conditions
 
