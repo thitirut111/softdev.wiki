@@ -217,12 +217,12 @@
 3. search > Windows PowerShell > run as administrator
 ![IMG_2306](https://github.com/s6501012610033/softdev/assets/142325369/a3e7e50b-f35a-477e-906c-79a917cc49ba)
 
-4. พิมพ์ Get-ExecutionPolicy แล้ว enter ถ้าขึ้น Restricted ให้พิมพ์ Set-ExecutionPolicy AllSigned หรือ Set-ExecutionPolicy Bypass -Scope Process ถ้าได้จะขึ้น AllSigned
+4. พิมพ์ "Get-ExecutionPolicy" แล้ว enter ถ้าขึ้น Restricted ให้พิมพ์ "Set-ExecutionPolicy AllSigned" หรือ "Set-ExecutionPolicy Bypass -Scope Process" ถ้าได้จะขึ้น AllSigned
 ![IMG_2308](https://github.com/s6501012610033/softdev/assets/142325369/35d29753-48c6-46d8-8750-92c841694e3e)
 
-5. พิมพ์ Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1')) แล้ว enter
+5. พิมพ์ "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))" แล้ว enter
 
-6. พิมพ์ choco install -y nodejs-lts microsoft-openjdk11 แล้ว enter
+6. พิมพ์ "choco install -y nodejs-lts microsoft-openjdk11" แล้ว enter
 ![IMG_2310](https://github.com/s6501012610033/softdev/assets/142325369/40d05bdb-9dc0-4fe2-9bca-46ddbdfa5ab5)
 
 7. เข้าไปที่เว็บไซต์ https://developer.android.com/studio กด download
@@ -292,20 +292,20 @@
 26. ในหัวข้อเดิม (user variables for ...) เลือก path > edit
 ![IMG_2338](https://github.com/s6501012610033/softdev/assets/142325369/8a083792-1464-46c3-bc04-f25508bb560e)
 
-27. จะขึ้นหน้านี้ ให้กด new และพิมพ์ %LOCALAPPDATA%\Android\Sdk\platform-tools แล้วกด OK ทุกหน้า
+27. จะขึ้นหน้านี้ ให้กด new และพิมพ์ "%LOCALAPPDATA%\Android\Sdk\platform-tools" แล้วกด OK ทุกหน้า
 ![IMG_2339](https://github.com/s6501012610033/softdev/assets/142325369/471bc229-4d8b-41c3-9313-919c2be41c24)
 ![IMG_2340](https://github.com/s6501012610033/softdev/assets/142325369/f1ef4a58-7e84-460b-b588-a7d235ceb9a8)
 ![IMG_2341](https://github.com/s6501012610033/softdev/assets/142325369/e86d4676-5534-45ec-91fc-48b298a8ce58)
 
 28. ออกมาหน้า search > cmd > open
 
-29. พิมพ์ npm uninstall -g react-native-cli @react-native-community/cli กด enter
+29. พิมพ์ "npm uninstall -g react-native-cli @react-native-community/cli" กด enter
 ![IMG_2342](https://github.com/s6501012610033/softdev/assets/142325369/04123b27-2aee-46d1-b1d7-e70d2ee5dcda)
 
-30. พิมพ์ npx react-native@latest init TestProject กด enter (ครง TestProject คือชื่อที่อยากตั้ง)
+30. พิมพ์ "npx react-native@latest init TestProject" กด enter (ครง TestProject คือชื่อที่อยากตั้ง)
 ![IMG_2343](https://github.com/s6501012610033/softdev/assets/142325369/03ec6d4e-e14b-4977-960c-152ccb184e8e)
 
-31. จะขึ้นตามรูป ให้พิมพ์ Y แล้ว enter
+31. จะขึ้นตามรูป ให้พิมพ์ "Y" แล้ว enter
 ![IMG_2344](https://github.com/s6501012610033/softdev/assets/142325369/b589cb6c-cc45-4f0a-83e3-d7766948cfad)
 
 32. เมื่อโหลดเรียบร้อยจะขึ้นตามรูป
@@ -335,15 +335,17 @@
 40. กด ... > terminal > new terminal
 ![IMG_2353](https://github.com/s6501012610033/softdev/assets/142325369/b7c45bff-e47e-4dac-a0cb-05a5d7dfed13)
 
-41. พิมพ์ npm start ใน terminal แล้วกด enter
+41. พิมพ์ "npm start" ใน terminal แล้วกด enter
 ![IMG_2354](https://github.com/s6501012610033/softdev/assets/142325369/0d3c6112-5d5d-4bcd-a155-6f765760e454)
 
 42. กด split terminal
 ![IMG_2355](https://github.com/s6501012610033/softdev/assets/142325369/ac5b8372-5bb1-4278-93a1-3cfd9861063c)
 
-43. พิมพ์ npm run android แล้วกด enter ใน terminal ที่ split ออกมา
+43. พิมพ์ "npm run android" แล้วกด enter ใน terminal ที่ split ออกมา
+![image](https://github.com/s6501012610033/softdev/assets/142325369/8d299f0e-1c39-489e-a5ce-1f0056eaaca4)
 
 44. เมื่อรันเสร็จจะขึ้นดังรูป
+![image](https://github.com/s6501012610033/softdev/assets/142325369/b257940e-dcf0-485b-b9d0-ef3c38197a9d)
 
 # Software Tools and Library
 ### Python
