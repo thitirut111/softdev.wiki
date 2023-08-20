@@ -208,48 +208,97 @@
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
 1. เข้าไปที่เว็บไซต์ https://reactnative.dev/docs/environment-setup?guide=native จะมีวิธีทำโดยละเอียด
+![IMG_2303](https://github.com/s6501012610033/softdev/assets/142325369/7c9e6ff0-60b6-4d5e-86ac-e23bb7fc4f12)
+![IMG_2304](https://github.com/s6501012610033/softdev/assets/142325369/8465b3da-3ee6-4ede-8995-daa2242187d8)
+
 2. เข้าไปที่เว็บไซต์ https://chocolatey.org/install
+![IMG_2305](https://github.com/s6501012610033/softdev/assets/142325369/ce0c8f27-8023-4118-839d-ab1881e68876)
+
 3. search > Windows PowerShell > run as administrator
+![IMG_2306](https://github.com/s6501012610033/softdev/assets/142325369/a3e7e50b-f35a-477e-906c-79a917cc49ba)
+
 4. พิมพ์ Get-ExecutionPolicy แล้ว enter ถ้าขึ้น Restricted ให้พิมพ์ Set-ExecutionPolicy AllSigned หรือ Set-ExecutionPolicy Bypass -Scope Process ถ้าได้จะขึ้น AllSigned
+![IMG_2308](https://github.com/s6501012610033/softdev/assets/142325369/35d29753-48c6-46d8-8750-92c841694e3e)
+
 5. พิมพ์ Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1')) แล้ว enter
+
 6. พิมพ์ choco install -y nodejs-lts microsoft-openjdk11 แล้ว enter
+![IMG_2310](https://github.com/s6501012610033/softdev/assets/142325369/40d05bdb-9dc0-4fe2-9bca-46ddbdfa5ab5)
+
 7. เข้าไปที่เว็บไซต์ https://developer.android.com/studio กด download
+
 8. ติ้กช่อง I have read and agree with the above terms and conditions
+
 9. เมื่อโหลดเรียบร้อย ให้เปิด file แล้วกดเข้าแอพที่เพิ่งโหลด จะเห็นหน้าดังกล่าว
+
 10. กด next ไปเรื่อยๆ จน install เสร็จให้กด finish
+
 11. เมื่อกด finish จะเด้งมาหน้า Android Studio Setup Wizard
+
 12. กด next ไปเรื่อยๆ เลือก theme และกด accept license ให้ครบ แล้วกด finish
+
 13. เมื่อเสร็จแล้วจะขึ้นหน้านี้ ให้กดปิดหน้านี้
+
 14. search > Android Studio > Run as administrator
+
 15. จะขึ้นหน้าคล้ายๆในข้อ 13 แต่จะมีคำว่า (Administrator)
+
 16. กด more actions > SDK manager
+
 17. กด show package details
+
 18. เลื่อนไปที่หัวข้อ Android 13.0 ("Tiramisu") แล้วกดติ๊กที่ช่องตามรูป แล้วกด OK
+
 19. เมื่อกด OK จะมีหน้าต่างขึ้นมาตามรูป ให้ตรวจสอบความถูกต้อง แล้วกด OK
+
 20. รอ download แล้วกด finish
+
 21. ออกมาหน้า search > edit the system environment variables > open
+
 22. จะขึ้นหน้า system properties
+
 23. กด environment variables จะขึ้นหน้าต่างดังรูป
+
 24. ในหัวข้อ user variables for ... > edit
+
 25. ใส่ variable name : "ANDROID_HOME", variable value : "%LOCALAPPDATA%\Android\Sdk" แล้วกด OK
+
 26. ในหัวข้อเดิม (user variables for ...) เลือก path > edit
+
 27. จะขึ้นหน้านี้ ให้กด new และพิมพ์ %LOCALAPPDATA%\Android\Sdk\platform-tools แล้วกด OK ทุกหน้า
+
 28. ออกมาหน้า search > cmd > open
+
 29. พิมพ์ npm uninstall -g react-native-cli @react-native-community/cli กด enter
+
 30. พิมพ์ npx react-native@latest init TestProject กด enter (ครง TestProject คือชื่อที่อยากตั้ง)
+
 31. จะขึ้นตามรูป ให้พิมพ์ Y แล้ว enter
+
 32. เมื่อโหลดเรียบร้อยจะขึ้นตามรูป
+
 33. กลับมาที่หน้า Android studio (Administrator) > more actions > virtual device manager
+
 34. กด create device
+
 35. เลือกรุ่นที่ต้องการ แล้วกด next
+
 36. เลือก Tiramisu (API level 33) แล้วกด next
+
 37. กด finish
+
 38. ออกจาก android studio มาเข้า VS code
+
 39. open folder ที่สร้างไว้ในข้อ 30
+
 40. กด ... > terminal > new terminal
+
 41. พิมพ์ npm start ใน terminal แล้วกด enter
+
 42. กด split terminal
+
 43. พิมพ์ npm run android แล้วกด enter ใน terminal ที่ split ออกมา
+
 44. เมื่อรันเสร็จจะขึ้นดังรูป
 
 # Software Tools and Library
